@@ -1,0 +1,28 @@
+# Entornos y dependencias
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secretos — NUNCA committear claves/tokens de APIs
+.env
+*.key
+
+# Datos crudos y procesados (pueden ser pesados; se regeneran con el pipeline)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Artefactos de herramientas
+.duckdb
+*.db
+mlruns/
+.dagster/
+target/        # dbt
+dbt_packages/
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,12 @@
+[project]
+name = "musica-aprender"
+version = "0.1.0"
+description = "Proyecto personal de aprendizaje de ciencia de datos sobre el dominio de la música."
+readme = "README.md"
+requires-python = ">=3.11"
+# Las dependencias se irán agregando FASE POR FASE, no todas de golpe.
+# Fase 1 (ingesta) será la primera en sumar paquetes (ej. httpx).
+dependencies = []
+
+[tool.uv]
+# uv es el gestor de entornos/paquetes moderno que usa este proyecto.
