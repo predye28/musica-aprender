@@ -27,6 +27,22 @@ uv venv
 
 Activate with: .venv\Scripts\activate
 
+## si queremos ejectuar un script:
+uv run src/fetch_artists.py
+
+# crear repo desde la terminal y eso por esa parte
+
+verificar que tenemos instalado el GitHub CLI con el
+gh --version
+
+si no lo instalamos con: winget install --id GitHub.cli
+
+para craer el repo seria primero logearnos con github: gh auth login
+
+ahora lo creamos de esta manera:
+
+gh repo create musica-aprender --public --source=. --remote=origin --push
+
 
 
 # LIBRERIAS INSTALADAS
